@@ -1,0 +1,756 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Accessories | Chinese Fashion Culture</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=PT+Serif:wght@400;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Beau+Rivage&amp;family=IM+Fell+English&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="main.js" defer></script>
+  </head>
+  <body class="resource-page accessories-page">
+    <!-- Shared site header and navigation. Keep this block synchronized across pages. -->
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="site-logo" href="index.html">Chinese<br />Fashion Culture</a>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+          aria-controls="main-navigation"
+          hidden
+        >
+          <span aria-hidden="true"></span>
+        </button>
+
+        <nav class="main-nav" id="main-navigation" aria-label="Main navigation">
+          <div class="nav-dropdown">
+            <a class="resource-link" href="resource.html">Resources</a>
+
+            <div class="dropdown-menu resources-panel">
+              <div class="resources-panel-inner">
+                <!-- Left: Introduction -->
+                <div class="resources-intro">
+                  <h3>RESOURCES</h3>
+
+                  <p>
+                    Explore the history of Chinese fashion through garment construction, traditional
+                    textiles, hairstyles, makeup, and accessories. Discover how clothing reflects
+                    the cultural traditions, aesthetics, and social life of different historical
+                    periods.
+                  </p>
+                </div>
+
+                <!-- Middle: Subjects -->
+                <div class="resources-links">
+                  <a href="garment-forms.html">Garment Forms</a>
+                  <a href="fabrics.html">Fabrics</a>
+                  <a href="hairstyles-makeup.html">Hair &amp; Makeup</a>
+                  <a href="accessories.html" aria-current="page">Accessories</a>
+                </div>
+
+                <!-- Right: Fashion Timeline -->
+                <div class="resources-links">
+                  <a href="fashion-timeline.html">Fashion Timeline</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <a href="about.html">About</a>
+          <a
+            href="https://jorsaga0623.github.io/Final/chinese-culture.html"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Jorsaga's Photo</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resource.html">Resources</a></li>
+        <li aria-current="page">Accessories</li>
+      </ol>
+    </nav>
+
+    <main class="resource-content accessories-content">
+      <section class="resource-intro">
+        <h1>Accessories</h1>
+        <p class="page-intro">
+          Accessories are an essential part of traditional Chinese fashion, combining beauty,
+          practicality, and cultural symbolism. Explore how hair ornaments, jewelry, and other
+          decorative accessories evolved across different dynasties, reflecting changing
+          craftsmanship and aesthetics.
+        </p>
+      </section>
+
+      <!-- Silver-grey scroll with an interactive dynasty index. -->
+      <div class="acc-scroll">
+        <div class="acc-paper">
+          <div class="acc-index" role="tablist" aria-label="Dynasties" aria-orientation="vertical">
+            <button
+              class="acc-tab"
+              type="button"
+              role="tab"
+              id="acc-tab-qin"
+              aria-controls="acc-panel-qin"
+              aria-selected="true"
+              tabindex="0"
+            >
+              <span class="acc-era-name">Qin &amp; Han</span>
+              <span class="acc-era-date">221 BCE – 220 CE</span>
+            </button>
+            <button
+              class="acc-tab"
+              type="button"
+              role="tab"
+              id="acc-tab-tang"
+              aria-controls="acc-panel-tang"
+              aria-selected="false"
+              tabindex="-1"
+            >
+              <span class="acc-era-name">Sui &amp; Tang</span>
+              <span class="acc-era-date">581 – 907 CE</span>
+            </button>
+            <button
+              class="acc-tab"
+              type="button"
+              role="tab"
+              id="acc-tab-song"
+              aria-controls="acc-panel-song"
+              aria-selected="false"
+              tabindex="-1"
+            >
+              <span class="acc-era-name">Song</span>
+              <span class="acc-era-date">960 – 1279 CE</span>
+            </button>
+            <button
+              class="acc-tab"
+              type="button"
+              role="tab"
+              id="acc-tab-ming"
+              aria-controls="acc-panel-ming"
+              aria-selected="false"
+              tabindex="-1"
+            >
+              <span class="acc-era-name">Ming</span>
+              <span class="acc-era-date">1368 – 1644 CE</span>
+            </button>
+            <button
+              class="acc-tab"
+              type="button"
+              role="tab"
+              id="acc-tab-qing"
+              aria-controls="acc-panel-qing"
+              aria-selected="false"
+              tabindex="-1"
+            >
+              <span class="acc-era-name">Qing</span>
+              <span class="acc-era-date">1644 – 1912 CE</span>
+            </button>
+            <button
+              class="acc-tab"
+              type="button"
+              role="tab"
+              id="acc-tab-republic"
+              aria-controls="acc-panel-republic"
+              aria-selected="false"
+              tabindex="-1"
+            >
+              <span class="acc-era-name">Republican Era</span>
+              <span class="acc-era-date">1912 – 1949 CE</span>
+            </button>
+          </div>
+          <div class="acc-panels">
+            <!--
+          Add your own images here. Each data-src has a suggested file path.
+          Save a matching image in images/accessories/ or edit data-src.
+          Missing images stay blank; do not remove the hidden attribute.
+        -->
+            <!-- Qin &amp; Han -->
+            <section
+              class="acc-panel"
+              role="tabpanel"
+              id="acc-panel-qin"
+              aria-labelledby="acc-tab-qin"
+              tabindex="0"
+            >
+              <header class="acc-period-header">
+                <h2 class="acc-period-chinese" lang="zh-Hans">秦汉</h2>
+                <p class="acc-period-date">221 BCE – 220 CE</p>
+              </header>
+
+              <h2 class="acc-period-title">Qin &amp; Han Dynasties</h2>
+              <p class="acc-summary">
+                Ritual traditions shaped the use of <strong>jade</strong> pendants and hair
+                ornaments, with <strong>gold</strong>, <strong>agate</strong> and
+                <strong>glass</strong> among the materials used.
+              </p>
+
+              <section class="acc-collection">
+                <h3>Hair Ornaments</h3>
+                <div class="acc-grid">
+                  <figure class="acc-object">
+                    <div class="acc-media">
+                      <img
+                        data-src="images/accessories/qin-buyao.jpg"
+                        alt="Buyao"
+                        width="600"
+                        height="600"
+                        hidden
+                      />
+                    </div>
+                    <figcaption>
+                      <span class="acc-object-name">Buyao</span>
+                      <span class="acc-object-chinese" lang="zh-Hans">步摇</span>
+                    </figcaption>
+                  </figure>
+                  <figure class="acc-object">
+                    <div class="acc-media">
+                      <img
+                        data-src="images/accessories/qin-jade-hairpin.jpg"
+                        alt="Jade Hairpin"
+                        width="600"
+                        height="600"
+                        hidden
+                      />
+                    </div>
+                    <figcaption>
+                      <span class="acc-object-name">Jade Hairpin</span>
+                      <span class="acc-object-chinese" lang="zh-Hans">玉簪</span>
+                    </figcaption>
+                  </figure>
+                </div>
+              </section>
+
+              <section class="acc-collection">
+                <h3>Personal Accessories</h3>
+                <div class="acc-grid">
+                  <figure class="acc-object">
+                    <div class="acc-media">
+                      <img
+                        data-src="images/accessories/qin-jade-pendant-set.jpg"
+                        alt="Jade Pendant Set"
+                        width="600"
+                        height="600"
+                        hidden
+                      />
+                    </div>
+                    <figcaption>
+                      <span class="acc-object-name">Jade Pendant Set</span>
+                      <span class="acc-object-chinese" lang="zh-Hans">组玉佩</span>
+                    </figcaption>
+                  </figure>
+                  <figure class="acc-object">
+                    <div class="acc-media">
+                      <img
+                        data-src="images/accessories/qin-belt-hook.jpg"
+                        alt="Belt Hook"
+                        width="600"
+                        height="600"
+                        hidden
+                      />
+                    </div>
+                    <figcaption>
+                      <span class="acc-object-name">Belt Hook</span>
+                      <span class="acc-object-chinese" lang="zh-Hans">玉带钩</span>
+                    </figcaption>
+                  </figure>
+                </div>
+              </section>
+            </section>
+
+            <!-- Sui &amp; Tang -->
+            <section
+              class="acc-panel"
+              role="tabpanel"
+              id="acc-panel-tang"
+              aria-labelledby="acc-tab-tang"
+              tabindex="0"
+              hidden
+            >
+              <header class="acc-period-header">
+                <h2 class="acc-period-chinese" lang="zh-Hans">隋唐</h2>
+                <p class="acc-period-date">581 – 907 CE</p>
+              </header>
+
+              <h2 class="acc-period-title">Sui &amp; Tang Dynasties</h2>
+              <p class="acc-summary">
+                <strong>Gold</strong>, <strong>silver</strong>, <strong>pearls</strong> and
+                <strong>precious stones</strong> featured in elaborate hair ornaments and jewellery.
+                Techniques such as filigree, granulation and inlay enriched the decorative
+                aesthetics of the period.
+              </p>
+
+              <section class="acc-collection">
+                <h3>Hair Ornaments</h3>
+                <div class="acc-grid">
+                  <figure class="acc-object">
+                    <div class="acc-media">
+                      <img
+                        data-src="images/accessories/tang-floral-hairpin.jpg"
+                        alt="Floral Hairpin"
+                        width="600"
+                        height="600"
+                        hidden
+                      />
+                    </div>
+                    <figcaption>
+                      <span class="acc-object-name">Floral Hairpin</span>
+                      <span class="acc-object-chinese" lang="zh-Hans">花钗</span>
+                    </figcaption>
+                  </figure>
+                  <figure class="acc-object">
+                    <div class="acc-media">
+                      <img
+                        data-src="images/accessories/tang-decorative-comb.jpg"
+                        alt="Decorative Comb"
+                        width="600"
+                        height="600"
+                        hidden
+                      />
+                    </div>
+                    <figcaption>
+                      <span class="acc-object-name">Decorative Comb</span>
+                      <span class="acc-object-chinese" lang="zh-Hans">梳篦</span>
+                    </figcaption>
+                  </figure>
+                </div>
+              </section>
+
+              <section class="acc-collection">
+                <h3>Personal Accessories</h3>
+                <div class="acc-grid">
+                  <figure class="acc-object">
+                    <div class="acc-media">
+                      <img
+                        data-src="images/accessories/tang-yingluo.jpg"
+                        alt="Yingluo"
+                        width="600"
+                        height="600"
+                        hidden
+                      />
+                    </div>
+                    <figcaption>
+                      <span class="acc-object-name">Yingluo</span>
+                      <span class="acc-object-chinese" lang="zh-Hans">璎珞</span>
+                    </figcaption>
+                  </figure>
+                  <figure class="acc-object">
+                    <div class="acc-media">
+                      <img
+                        data-src="images/accessories/tang-armlet.jpg"
+                        alt="Armlet"
+                        width="600"
+                        height="600"
+                        hidden
+                      />
+                    </div>
+                    <figcaption>
+                      <span class="acc-object-name">Armlet</span>
+                      <span class="acc-object-chinese" lang="zh-Hans">臂钏</span>
+                    </figcaption>
+                  </figure>
+                </div>
+              </section>
+            </section>
+
+            <!-- Song -->
+            <section
+              class="acc-panel"
+              role="tabpanel"
+              id="acc-panel-song"
+              aria-labelledby="acc-tab-song"
+              tabindex="0"
+              hidden
+            >
+              <header class="acc-period-header">
+                <h2 class="acc-period-chinese" lang="zh-Hans">宋</h2>
+                <p class="acc-period-date">960 – 1279 CE</p>
+              </header>
+
+              <h2 class="acc-period-title">Song Dynasty</h2>
+              <p class="acc-summary">
+                Fine crowns, hairpins and delicate jewellery crafted from <strong>pearls</strong>,
+                <strong>jade</strong>, <strong>silver</strong> and <strong>horn</strong> reflected
+                the refined aesthetics of Song-period dress.
+              </p>
+
+              <section class="acc-collection">
+                <h3>Hair Ornaments</h3>
+                <div class="acc-grid">
+                  <figure class="acc-object">
+                    <div class="acc-media">
+                      <img
+                        data-src="images/accessories/song-floral-crown.jpg"
+                        alt="Floral Crown"
+                        width="600"
+                        height="600"
+                        hidden
+                      />
+                    </div>
+                    <figcaption>
+                      <span class="acc-object-name">Floral Crown</span>
+                      <span class="acc-object-chinese" lang="zh-Hans">花冠</span>
+                    </figcaption>
+                  </figure>
+                  <figure class="acc-object">
+                    <div class="acc-media">
+                      <img
+                        data-src="images/accessories/song-long-hairpin.jpg"
+                        alt="Long Hairpin"
+                        width="600"
+                        height="600"
+                        hidden
+                      />
+                    </div>
+                    <figcaption>
+                      <span class="acc-object-name">Long Hairpin</span>
+                      <span class="acc-object-chinese" lang="zh-Hans">长脚簪</span>
+                    </figcaption>
+                  </figure>
+                </div>
+              </section>
+
+              <section class="acc-collection">
+                <h3>Personal Accessories</h3>
+                <div class="acc-grid">
+                  <figure class="acc-object">
+                    <div class="acc-media">
+                      <img
+                        data-src="images/accessories/song-pearl-jewellery.jpg"
+                        alt="Pearl Jewellery"
+                        width="600"
+                        height="600"
+                        hidden
+                      />
+                    </div>
+                    <figcaption>
+                      <span class="acc-object-name">Pearl Jewellery</span>
+                      <span class="acc-object-chinese" lang="zh-Hans">珍珠首饰</span>
+                    </figcaption>
+                  </figure>
+                  <figure class="acc-object">
+                    <div class="acc-media">
+                      <img
+                        data-src="images/accessories/song-xiapei-pendant.jpg"
+                        alt="Xiapei Pendant"
+                        width="600"
+                        height="600"
+                        hidden
+                      />
+                    </div>
+                    <figcaption>
+                      <span class="acc-object-name">Xiapei Pendant</span>
+                      <span class="acc-object-chinese" lang="zh-Hans">霞帔坠</span>
+                    </figcaption>
+                  </figure>
+                </div>
+              </section>
+            </section>
+
+            <!-- Ming -->
+            <section
+              class="acc-panel"
+              role="tabpanel"
+              id="acc-panel-ming"
+              aria-labelledby="acc-tab-ming"
+              tabindex="0"
+              hidden
+            >
+              <header class="acc-period-header">
+                <h2 class="acc-period-chinese" lang="zh-Hans">明</h2>
+                <p class="acc-period-date">1368 – 1644 CE</p>
+              </header>
+
+              <h2 class="acc-period-title">Ming Dynasty</h2>
+              <p class="acc-summary">
+                Coordinated headdresses and ceremonial ornaments made from <strong>gold</strong> and
+                <strong>precious gemstones</strong> showcased intricate filigree and inlay
+                techniques.
+              </p>
+
+              <section class="acc-collection">
+                <h3>Hair Ornaments</h3>
+                <div class="acc-grid">
+                  <figure class="acc-object">
+                    <div class="acc-media">
+                      <img
+                        data-src="images/accessories/ming-tiaoxin.jpg"
+                        alt="Tiaoxin"
+                        width="600"
+                        height="600"
+                        hidden
+                      />
+                    </div>
+                    <figcaption>
+                      <span class="acc-object-name">Tiaoxin</span>
+                      <span class="acc-object-chinese" lang="zh-Hans">挑心</span>
+                    </figcaption>
+                  </figure>
+                  <figure class="acc-object">
+                    <div class="acc-media">
+                      <img
+                        data-src="images/accessories/ming-phoenix-crown.jpg"
+                        alt="Phoenix Crown"
+                        width="600"
+                        height="600"
+                        hidden
+                      />
+                    </div>
+                    <figcaption>
+                      <span class="acc-object-name">Phoenix Crown</span>
+                      <span class="acc-object-chinese" lang="zh-Hans">凤冠</span>
+                    </figcaption>
+                  </figure>
+                </div>
+              </section>
+
+              <section class="acc-collection">
+                <h3>Personal Accessories</h3>
+                <div class="acc-grid">
+                  <figure class="acc-object">
+                    <div class="acc-media">
+                      <img
+                        data-src="images/accessories/ming-xiapei-pendant.jpg"
+                        alt="Xiapei Pendant"
+                        width="600"
+                        height="600"
+                        hidden
+                      />
+                    </div>
+                    <figcaption>
+                      <span class="acc-object-name">Xiapei Pendant</span>
+                      <span class="acc-object-chinese" lang="zh-Hans">霞帔坠</span>
+                    </figcaption>
+                  </figure>
+                  <figure class="acc-object">
+                    <div class="acc-media">
+                      <img
+                        data-src="images/accessories/ming-jinbu.jpg"
+                        alt="Jinbu"
+                        width="600"
+                        height="600"
+                        hidden
+                      />
+                    </div>
+                    <figcaption>
+                      <span class="acc-object-name">Jinbu</span>
+                      <span class="acc-object-chinese" lang="zh-Hans">禁步</span>
+                    </figcaption>
+                  </figure>
+                </div>
+              </section>
+            </section>
+
+            <!-- Qing -->
+            <section
+              class="acc-panel"
+              role="tabpanel"
+              id="acc-panel-qing"
+              aria-labelledby="acc-tab-qing"
+              tabindex="0"
+              hidden
+            >
+              <header class="acc-period-header">
+                <h2 class="acc-period-chinese" lang="zh-Hans">清</h2>
+                <p class="acc-period-date">1644 – 1912 CE</p>
+              </header>
+
+              <h2 class="acc-period-title">Qing Dynasty</h2>
+              <p class="acc-summary">
+                <strong>Jadeite</strong>, <strong>coral</strong> and <strong>pearls</strong>,
+                together with <strong>kingfisher feathers</strong> used in intricate inlay, enriched
+                the colourful headdresses and personal adornments of Qing-period dress.
+              </p>
+
+              <section class="acc-collection">
+                <h3>Hair Ornaments</h3>
+                <div class="acc-grid">
+                  <figure class="acc-object">
+                    <div class="acc-media">
+                      <img
+                        data-src="images/accessories/qing-bianfang.jpg"
+                        alt="Bianfang"
+                        width="600"
+                        height="600"
+                        hidden
+                      />
+                    </div>
+                    <figcaption>
+                      <span class="acc-object-name">Bianfang</span>
+                      <span class="acc-object-chinese" lang="zh-Hans">扁方</span>
+                    </figcaption>
+                  </figure>
+                  <figure class="acc-object">
+                    <div class="acc-media">
+                      <img
+                        data-src="images/accessories/qing-tian-tsui-hairpin.jpg"
+                        alt="Tian-tsui Hairpin"
+                        width="600"
+                        height="600"
+                        hidden
+                      />
+                    </div>
+                    <figcaption>
+                      <span class="acc-object-name">Tian-tsui Hairpin</span>
+                      <span class="acc-object-chinese" lang="zh-Hans">点翠发簪</span>
+                    </figcaption>
+                  </figure>
+                </div>
+              </section>
+
+              <section class="acc-collection">
+                <h3>Personal Accessories</h3>
+                <div class="acc-grid">
+                  <figure class="acc-object">
+                    <div class="acc-media">
+                      <img
+                        data-src="images/accessories/qing-yajin.jpg"
+                        alt="Yajin"
+                        width="600"
+                        height="600"
+                        hidden
+                      />
+                    </div>
+                    <figcaption>
+                      <span class="acc-object-name">Yajin</span>
+                      <span class="acc-object-chinese" lang="zh-Hans">压襟</span>
+                    </figcaption>
+                  </figure>
+                  <figure class="acc-object">
+                    <div class="acc-media">
+                      <img
+                        data-src="images/accessories/qing-eighteen-bead-bracelet.jpg"
+                        alt="Eighteen-bead Bracelet"
+                        width="600"
+                        height="600"
+                        hidden
+                      />
+                    </div>
+                    <figcaption>
+                      <span class="acc-object-name">Eighteen-bead Bracelet</span>
+                      <span class="acc-object-chinese" lang="zh-Hans">十八子</span>
+                    </figcaption>
+                  </figure>
+                </div>
+              </section>
+            </section>
+
+            <!-- Republican Era -->
+            <section
+              class="acc-panel"
+              role="tabpanel"
+              id="acc-panel-republic"
+              aria-labelledby="acc-tab-republic"
+              tabindex="0"
+              hidden
+            >
+              <header class="acc-period-header">
+                <h2 class="acc-period-chinese" lang="zh-Hans">民国</h2>
+                <p class="acc-period-date">1912 – 1949 CE</p>
+              </header>
+
+              <h2 class="acc-period-title">Republican Era</h2>
+              <p class="acc-summary">
+                Traditional <strong>pearl</strong> and <strong>jadeite</strong> jewellery continued
+                alongside modern hair accessories featuring <strong>crystal</strong> and
+                <strong>metal</strong>, Western-inspired jewellery and urban fashion accessories.
+              </p>
+
+              <section class="acc-collection">
+                <h3>Hair &amp; Head Accessories</h3>
+                <div class="acc-grid">
+                  <figure class="acc-object">
+                    <div class="acc-media">
+                      <img
+                        data-src="images/accessories/republic-hair-clips.jpg"
+                        alt="Hair Clips"
+                        width="600"
+                        height="600"
+                        hidden
+                      />
+                    </div>
+                    <figcaption>
+                      <span class="acc-object-name">Hair Clips</span>
+                      <span class="acc-object-chinese" lang="zh-Hans">发卡</span>
+                    </figcaption>
+                  </figure>
+                  <figure class="acc-object">
+                    <div class="acc-media">
+                      <img
+                        data-src="images/accessories/republic-cloche-hat.jpg"
+                        alt="Cloche Hat"
+                        width="600"
+                        height="600"
+                        hidden
+                      />
+                    </div>
+                    <figcaption>
+                      <span class="acc-object-name">Cloche Hat</span>
+                      <span class="acc-object-chinese" lang="zh-Hans">钟形帽</span>
+                    </figcaption>
+                  </figure>
+                </div>
+              </section>
+
+              <section class="acc-collection">
+                <h3>Personal Accessories</h3>
+                <div class="acc-grid">
+                  <figure class="acc-object">
+                    <div class="acc-media">
+                      <img
+                        data-src="images/accessories/republic-pearl-necklace.jpg"
+                        alt="Pearl Necklace"
+                        width="600"
+                        height="600"
+                        hidden
+                      />
+                    </div>
+                    <figcaption>
+                      <span class="acc-object-name">Pearl Necklace</span>
+                      <span class="acc-object-chinese" lang="zh-Hans">珍珠项链</span>
+                    </figcaption>
+                  </figure>
+                  <figure class="acc-object">
+                    <div class="acc-media">
+                      <img
+                        data-src="images/accessories/republic-jadeite-bangle.jpg"
+                        alt="Jadeite Bangle"
+                        width="600"
+                        height="600"
+                        hidden
+                      />
+                    </div>
+                    <figcaption>
+                      <span class="acc-object-name">Jadeite Bangle</span>
+                      <span class="acc-object-chinese" lang="zh-Hans">翡翠手镯</span>
+                    </figcaption>
+                  </figure>
+                </div>
+              </section>
+            </section>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Shared footer and copyright credits. -->
+    <footer class="site-footer">
+      &copy; 2026 Chinese Fashion Culture &middot;
+      <a href="copyright.html">Copyright &amp; Credits</a>
+    </footer>
+  </body>
+</html>

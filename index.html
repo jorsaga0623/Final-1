@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chinese Fashion Culture</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=PT+Serif:wght@400;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Beau+Rivage&amp;family=IM+Fell+English&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="main.js" defer></script>
+  </head>
+  <body>
+    <!-- Shared site header and navigation. Keep this block synchronized across pages. -->
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="site-logo" href="index.html" aria-current="page">Chinese<br />Fashion Culture</a>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+          aria-controls="main-navigation"
+          hidden
+        >
+          <span aria-hidden="true"></span>
+        </button>
+
+        <nav class="main-nav" id="main-navigation" aria-label="Main navigation">
+          <div class="nav-dropdown">
+            <a class="resource-link" href="resource.html">Resources</a>
+
+            <div class="dropdown-menu resources-panel">
+              <div class="resources-panel-inner">
+                <!-- Left: Introduction -->
+                <div class="resources-intro">
+                  <h3>RESOURCES</h3>
+
+                  <p>
+                    Explore the history of Chinese fashion through garment construction, traditional
+                    textiles, hairstyles, makeup, and accessories. Discover how clothing reflects
+                    the cultural traditions, aesthetics, and social life of different historical
+                    periods.
+                  </p>
+                </div>
+
+                <!-- Middle: Subjects -->
+                <div class="resources-links">
+                  <a href="garment-forms.html">Garment Forms</a>
+                  <a href="fabrics.html">Fabrics</a>
+                  <a href="hairstyles-makeup.html">Hair &amp; Makeup</a>
+                  <a href="accessories.html">Accessories</a>
+                </div>
+
+                <!-- Right: Fashion Timeline -->
+                <div class="resources-links">
+                  <a href="fashion-timeline.html">Fashion Timeline</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <a href="about.html">About</a>
+          <a
+            href="https://jorsaga0623.github.io/Final/chinese-culture.html"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Jorsaga's Photo</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main content -->
+    <main>
+      <!-- Hero section -->
+      <section class="hero" aria-label="Introduction">
+        <div class="hero-photos" aria-hidden="true">
+          <img class="hero-photo is-active" src="images/hero-cover.jpg" alt="" />
+          <img class="hero-photo" src="images/hero-02.jpg" alt="" />
+          <img class="hero-photo" src="images/hero-03.jpg" alt="" />
+        </div>
+        <h1>
+          <span class="hero-title-main">Chinese Fashion</span>
+          <span class="hero-title-sub">Through History</span>
+        </h1>
+        <div class="hero-dots" role="group" aria-label="Choose a hero photo">
+          <button type="button" aria-label="Show photo 1" aria-current="true"></button>
+          <button type="button" aria-label="Show photo 2"></button>
+          <button type="button" aria-label="Show photo 3"></button>
+        </div>
+      </section>
+
+      <section class="about-strip" id="about" aria-label="About Us">
+        <div class="about-strip-inner">
+          <p>
+            Chinese Fashion Culture explores the history of Chinese dress, tracing how women’s
+            clothing, hairstyles, makeup, and accessories changed across dynasties.
+          </p>
+
+          <a class="about-strip-link" href="about.html">About Us</a>
+        </div>
+      </section>
+
+      <!-- History timeline -->
+      <section class="content-section" id="fashion-timeline">
+        <h2 class="dynasty-heading">Explore the Dynasty</h2>
+        <div class="history-grid" id="history">
+          <a
+            class="timeline-card"
+            href="fashion-timeline.html#qin-han"
+            aria-label="Qin–Han clothing"
+          >
+            <img src="images/han-dynasty.jpg" alt="Illustration of Qin and Han dynasty clothing" />
+            <span class="timeline-card-overlay" aria-hidden="true">
+              <span class="timeline-card-chinese" lang="zh-Hans">秦汉</span>
+              <span class="timeline-card-english">Qin–Han</span>
+              <span class="timeline-card-dates">221 BCE – 220 CE</span>
+            </span>
+          </a>
+
+          <a
+            class="timeline-card"
+            href="fashion-timeline.html#sui-tang"
+            aria-label="Sui–Tang clothing, 581–907 CE"
+          >
+            <img src="images/tang-fashion.jpg" alt="Tang dynasty clothing" />
+            <span class="timeline-card-overlay" aria-hidden="true">
+              <span class="timeline-card-chinese" lang="zh-Hans">隋唐</span>
+              <span class="timeline-card-english">Sui–Tang</span>
+              <span class="timeline-card-dates">581–907 CE</span>
+            </span>
+          </a>
+
+          <a
+            class="timeline-card"
+            href="fashion-timeline.html#song"
+            aria-label="Song dynasty clothing, 960–1279 CE"
+          >
+            <img src="images/song-cover.jpg" alt="Song dynasty clothing" />
+            <span class="timeline-card-overlay" aria-hidden="true">
+              <span class="timeline-card-chinese" lang="zh-Hans">宋</span>
+              <span class="timeline-card-english">Song Dynasty</span>
+              <span class="timeline-card-dates">960–1279 CE</span>
+            </span>
+          </a>
+
+          <a
+            class="timeline-card"
+            href="fashion-timeline.html#ming"
+            aria-label="Ming dynasty clothing, 1368–1644 CE"
+          >
+            <img src="images/ming-cover.jpg" alt="Ming dynasty clothing" />
+            <span class="timeline-card-overlay" aria-hidden="true">
+              <span class="timeline-card-chinese" lang="zh-Hans">明</span>
+              <span class="timeline-card-english">Ming Dynasty</span>
+              <span class="timeline-card-dates">1368–1644 CE</span>
+            </span>
+          </a>
+
+          <a
+            class="timeline-card"
+            href="fashion-timeline.html#qing"
+            aria-label="Qing dynasty clothing, 1644–1911 CE"
+          >
+            <img src="images/qing-cover.jpg" alt="Qing dynasty clothing" />
+            <span class="timeline-card-overlay" aria-hidden="true">
+              <span class="timeline-card-chinese" lang="zh-Hans">清</span>
+              <span class="timeline-card-english">Qing Dynasty</span>
+              <span class="timeline-card-dates">1644–1911 CE</span>
+            </span>
+          </a>
+
+          <a
+            class="timeline-card"
+            href="fashion-timeline.html#modern"
+            aria-label="Republican-era clothing, 1912–1949"
+          >
+            <img src="images/qipao-cover.jpg" alt="Republican-era qipao" />
+            <span class="timeline-card-overlay" aria-hidden="true">
+              <span class="timeline-card-chinese" lang="zh-Hans">民国</span>
+              <span class="timeline-card-english">Republican Era</span>
+              <span class="timeline-card-dates">1912–1949</span>
+            </span>
+          </a>
+        </div>
+      </section>
+
+      <div class="timeline-banner">
+        <div class="timeline-banner-inner">
+          <div class="timeline-banner-photos" aria-hidden="true">
+            <img src="images/timeline1.jpg" alt="" />
+            <img src="images/timeline2.jpg" alt="" />
+            <img src="images/timeline3.jpg" alt="" />
+          </div>
+
+          <p class="timeline-banner-text">Explore Chinese dress across the dynasties.</p>
+
+          <a class="timeline-banner-link" href="fashion-timeline.html">
+            View Timeline <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Explore by subject -->
+      <section class="content-section subjects-section" id="styles">
+        <h2 class="dynasty-heading">Explore by Subject</h2>
+
+        <ul class="subject-grid" id="subject-slides">
+          <li>
+            <a class="subject-card" href="garment-forms.html">
+              <img src="images/clothing.jpg" alt="" loading="lazy" />
+              <div class="subject-card-copy">
+                <h3>Clothing</h3>
+                <p>Discover robes, skirts, and silhouettes across dynasties.</p>
+                <span class="subject-card-link">Learn more</span>
+              </div>
+            </a>
+          </li>
+
+          <!-- Hair and makeup share one subject page. -->
+          <li>
+            <a class="subject-card" id="makeup" href="hairstyles-makeup.html">
+              <img src="images/hairstyles.jpg" alt="" loading="lazy" />
+              <div class="subject-card-copy">
+                <h3>Hair &amp; Makeup</h3>
+                <p>Explore traditional hairstyles and makeup across Chinese dynasties.</p>
+                <span class="subject-card-link">Learn more</span>
+              </div>
+            </a>
+          </li>
+
+          <li>
+            <a class="subject-card" href="accessories.html">
+              <img src="images/accessories.jpg" alt="" loading="lazy" />
+              <div class="subject-card-copy">
+                <h3>Accessories</h3>
+                <p>Explore hairpins, jewelry, and other details of traditional dress.</p>
+                <span class="subject-card-link">Learn more</span>
+              </div>
+            </a>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Featured book -->
+      <section class="featured-section" id="featured">
+        <article class="featured-article">
+          <img
+            class="book-cover"
+            src="images/hanfu-book.jpg"
+            alt="Cover of Hanfu: A Visual Primer"
+            loading="lazy"
+          />
+
+          <div class="featured-text">
+            <h2>Hanfu: A Visual Primer of Historical Han Chinese Attire</h2>
+            <p>By Jieyu Yan and Jason Tse</p>
+
+            <p>
+              Created by the Northern California Hanfu Association, this illustrated
+              English-language guide traces the history of Han Chinese dress from the Eastern Zhou
+              period through the Ming dynasty. Photographs of reconstructed outfits show what
+              scholars, women, soldiers, and people from other walks of life wore. The book draws on
+              archaeological finds, paintings, and historical texts to explain how these garments
+              were worn and how styles changed over time.
+            </p>
+
+            <a href="https://www.amazon.com/dp/B0FN6RPP8C">
+              View on Amazon <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <!-- Shared footer and copyright credits. -->
+    <footer class="site-footer">
+      &copy; 2026 Chinese Fashion Culture &middot;
+      <a href="copyright.html">Copyright &amp; Credits</a>
+    </footer>
+  </body>
+</html>

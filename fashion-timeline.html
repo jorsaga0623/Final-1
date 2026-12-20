@@ -1,0 +1,971 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fashion Timeline | Chinese Fashion Culture</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=PT+Serif:wght@400;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Beau+Rivage&amp;family=IM+Fell+English&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="fashion-timeline.css" />
+
+    <script src="main.js" defer></script>
+    <script src="fashion-timeline.js" defer></script>
+  </head>
+  <body>
+    <!-- Shared site header and navigation. Keep this block synchronized across pages. -->
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="site-logo" href="index.html">Chinese<br />Fashion Culture</a>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+          aria-controls="main-navigation"
+          hidden
+        >
+          <span aria-hidden="true"></span>
+        </button>
+
+        <nav class="main-nav" id="main-navigation" aria-label="Main navigation">
+          <div class="nav-dropdown">
+            <a class="resource-link" href="resource.html">Resources</a>
+
+            <div class="dropdown-menu resources-panel">
+              <div class="resources-panel-inner">
+                <!-- Left: Introduction -->
+                <div class="resources-intro">
+                  <h3>RESOURCES</h3>
+
+                  <p>
+                    Explore the history of Chinese fashion through garment construction, traditional
+                    textiles, hairstyles, makeup, and accessories. Discover how clothing reflects
+                    the cultural traditions, aesthetics, and social life of different historical
+                    periods.
+                  </p>
+                </div>
+
+                <!-- Middle: Subjects -->
+                <div class="resources-links">
+                  <a href="garment-forms.html">Garment Forms</a>
+                  <a href="fabrics.html">Fabrics</a>
+                  <a href="hairstyles-makeup.html">Hair &amp; Makeup</a>
+                  <a href="accessories.html">Accessories</a>
+                </div>
+
+                <!-- Right: Fashion Timeline -->
+                <div class="resources-links">
+                  <a href="fashion-timeline.html" aria-current="page">Fashion Timeline</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <a href="about.html">About</a>
+          <a
+            href="https://jorsaga0623.github.io/Final/chinese-culture.html"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Jorsaga's Photo</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <!-- Breadcrumbs -->
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resource.html">Resources</a></li>
+        <li aria-current="page">Fashion Timeline</li>
+      </ol>
+    </nav>
+
+    <div class="hero">
+      <img alt="" src="images/timeline-sky.png" />
+      <img alt="" src="images/timeline-ridges.png" />
+      <img alt="" src="images/timeline-water.png" />
+      <img alt="" src="images/timeline-reflection.png" />
+      <img alt="" src="images/timeline-pavilion.png" />
+      <img class="timeline-mist" alt="" src="images/timeline-mist.png" />
+      <img alt="" src="images/timeline-orchid.png" />
+      <svg aria-hidden="true" viewBox="0 0 1920 1080">
+        <defs>
+          <linearGradient id="silk" x2="0" y2="1">
+            <stop stop-color="#fff" stop-opacity=".92" />
+            <stop offset="1" stop-color="#b4d7d8" stop-opacity=".45" />
+          </linearGradient>
+          <g id="wing">
+            <path
+              d="M0 0 Q-24 -24 -68 -25 C-86 -24 -74 -13 -57 -12 Q-22 -8 0 0"
+              fill="url(#silk)"
+              stroke="#395564"
+              stroke-width="1.1"
+            />
+            <path
+              d="M0 0L-70 -22 M-31 -14l-9 5 M-46 -18l-9 6 M-61 -20l-5 5"
+              fill="none"
+              stroke="#496373"
+              stroke-width=".65"
+            />
+            <path d="M-67 -25l8 1" stroke="#af4d36" stroke-width="2" />
+          </g>
+        </defs>
+        <g id="fly" transform="translate(1740 895)">
+          <g transform="translate(0 -13) rotate(-9)">
+            <path
+              d="M0 0L-9 4L-9 12M-2 0L4 6L2 14M3 0L11 4L12 11"
+              fill="none"
+              stroke="#432e29"
+              stroke-width="1.6"
+            />
+            <path d="M0 0Q39 4 91 -8" stroke="#792c23" fill="none" stroke-width="5" />
+            <path
+              d="M0 -1Q39 3 91 -9"
+              stroke="#ef7042"
+              fill="none"
+              stroke-width="3.6"
+              stroke-dasharray="10 1.4"
+            />
+            <ellipse rx="12" ry="6" fill="#a73621" />
+            <ellipse cy="-2" rx="9" ry="3" fill="#ec6537" />
+            <circle cx="-13" r="6.4" fill="#592723" />
+            <circle cx="-14" cy="-2" r="3.7" fill="#bb4125" />
+            <circle cx="-15" cy="-3" r="1.4" fill="white" />
+            <g id="wings">
+              <use href="#wing" transform="rotate(22)" />
+              <use href="#wing" transform="scale(-1 1) rotate(22)" />
+              <use href="#wing" />
+              <use href="#wing" transform="scale(-1 1)" />
+            </g>
+          </g>
+        </g>
+      </svg>
+      <div class="title">
+        <h1>Fashion Timeline</h1>
+        <b> </b>
+      </div>
+      <a href="#fashion-timeline">EXPLORE</a>
+    </div>
+    <div class="shore" aria-hidden="true"></div>
+    <div class="roll">
+      <div class="rod">
+        <i> </i>
+        <i> </i>
+      </div>
+      <div class="paper">
+        <main id="fashion-timeline">
+          <aside class="chapter-index" aria-label="History Timeline">
+            <a href="#qin-han">
+              Qin &amp; Han
+              <small>221 BCE–220 CE</small>
+            </a>
+
+            <a href="#sui-tang">
+              Sui &amp; Tang
+              <small>581–907</small>
+            </a>
+
+            <a href="#song">
+              Song
+              <small>960–1279</small>
+            </a>
+
+            <a href="#ming">
+              Ming
+              <small>1368–1644</small>
+            </a>
+
+            <a href="#qing">
+              Qing
+              <small>1644–1912</small>
+            </a>
+
+            <a href="#modern">
+              Modern Era
+              <small>1912–1949</small>
+            </a>
+          </aside>
+
+          <div>
+            <section class="chapter" id="qin-han">
+              <!-- Dynasty Title -->
+              <h1 tabindex="-1"><span lang="zh">秦汉</span> · Qin &amp; Han</h1>
+
+              <p class="dynasty-period">221 BCE – 220 CE</p>
+
+              <!-- Introduction -->
+              <div class="dynasty-intro">
+                <h2>Key Clothing Styles</h2>
+
+                <p>
+                  The <em>Shenyi</em> (深衣), a garment with the upper and lower sections sewn
+                  together, and full-length robes were prominent styles during the Qin and Han
+                  dynasties. Crossed collars and multiple layers of contrasting fabric created a
+                  distinctive neckline.
+                </p>
+              </div>
+
+              <!-- Quju Robe -->
+              <div class="garment-row">
+                <div class="garment-image">
+                  <div class="artwork">
+                    <img
+                      src="images/qin-han-quju.jpg"
+                      alt="Illustration of a woman wearing a Quju robe"
+                    />
+                  </div>
+                </div>
+
+                <div class="garment-info">
+                  <h2><span lang="zh">曲裾袍</span> · Quju Robe</h2>
+
+                  <p>
+                    An elongated front panel wraps around the body, creating a distinctive curved
+                    line across the skirt. Decorative borders trace the folds of the robe, creating
+                    an elegant and flowing silhouette.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Zhiju Robe -->
+              <div class="garment-row">
+                <div class="garment-image">
+                  <img
+                    src="images/qin-han-zhiju.jpg"
+                    alt="Illustration of a woman wearing a Zhiju robe"
+                  />
+                </div>
+
+                <div class="garment-info">
+                  <h2><span lang="zh">直裾袍</span> · Zhiju Robe</h2>
+
+                  <p>
+                    Also known as <em>Chanyu</em> (襜褕), the Zhiju robe featured a straight front
+                    panel and an elongated silhouette. Contrasting trim highlighted the collar and
+                    cuffs. Its popularity gradually increased throughout the Han dynasty.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Ruqun -->
+              <div class="garment-row">
+                <div class="garment-image">
+                  <img
+                    src="images/qin-han-ruqun.jpg"
+                    alt="Illustration of a woman wearing a Ruqun"
+                  />
+                </div>
+
+                <div class="garment-info">
+                  <h2><span lang="zh">襦裙</span> · Ruqun</h2>
+
+                  <p>
+                    The Ruqun was a two-piece ensemble commonly worn by women in everyday life. It
+                    paired a short upper garment, or <em>Ru</em>, with a long skirt, or
+                    <em>Qun</em>. The two pieces allowed for contrasting colors and patterns.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Next Dynasty -->
+              <nav class="chapter-nav" aria-label="Chapter navigation">
+                <a href="#sui-tang">Next · Sui &amp; Tang →</a>
+              </nav>
+            </section>
+
+            <section class="chapter" id="sui-tang" hidden>
+              <!-- Dynasty Title -->
+              <h1 tabindex="-1"><span lang="zh">隋唐</span> · Sui &amp; Tang</h1>
+
+              <p class="dynasty-period">581 – 907 CE</p>
+
+              <!-- Introduction -->
+              <div class="dynasty-intro">
+                <h2>The Evolution of Women's Fashion</h2>
+
+                <p>
+                  The Sui and Tang dynasties marked a remarkable period of cultural exchange and
+                  innovation in Chinese fashion. Traditional Chinese clothing incorporated
+                  influences from Central Asia and neighboring cultures. High-waisted skirts,
+                  flowing silk shawls, elaborate hairstyles, and intricate jewelry reflected both
+                  social status and changing aesthetic preferences.
+                </p>
+
+                <p>
+                  The following four reconstructions illustrate the evolution of women's fashion
+                  from the Sui dynasty through the early Tang and Wu Zhou periods.
+                </p>
+              </div>
+
+              <!-- 01 Sui Dynasty -->
+              <div class="garment-row">
+                <div class="garment-image">
+                  <div class="artwork">
+                    <img
+                      src="images/sui-dynasty.jpg"
+                      alt="Sui dynasty fashion reconstruction
+             featuring a green wide-sleeved garment,
+             an orange patterned skirt and a lotus bun"
+                    />
+                  </div>
+                </div>
+
+                <div class="garment-info">
+                  <h2>
+                    <span lang="zh">隋代</span>
+                    Sui Dynasty
+                  </h2>
+
+                  <p class="garment-period">581 – 618 CE</p>
+
+                  <p>
+                    Women's fashion during the Sui dynasty featured elongated silhouettes and
+                    high-waisted skirts. This reconstruction combines a pale green upper garment
+                    with flowing wide sleeves and an orange skirt decorated with patterns inspired
+                    by traditional resist-dyeing techniques.
+                  </p>
+
+                  <p>
+                    The lotus-shaped bun, known as
+                    <em>Fanhe Ji</em> (翻荷髻), is complemented by jade hairpins, a gemstone
+                    necklace, and gold bracelets. The distinctive upturned shoes complete the
+                    ensemble.
+                  </p>
+                </div>
+              </div>
+
+              <!-- 02 Early Tang - Zhenguan Era -->
+              <div class="garment-row">
+                <div class="garment-image">
+                  <img
+                    src="images/tang-zhenguan.jpg"
+                    alt="Early Tang fashion reconstruction
+           featuring a striped skirt, narrow-sleeved
+           blouse and flowing pink shawl"
+                  />
+                </div>
+
+                <div class="garment-info">
+                  <h2>
+                    <span lang="zh">贞观时期</span>
+                    Early Tang – Zhenguan Era
+                  </h2>
+
+                  <p class="garment-period">630 CE</p>
+
+                  <p>
+                    During the early Tang dynasty, narrow-sleeved blouses and high-waisted skirts
+                    created a slender and graceful silhouette. The crossed collar and decorative
+                    cuff borders added delicate details to the upper garment.
+                  </p>
+
+                  <p>
+                    The suspended skirt, known as
+                    <em>Beidai Jiansequn</em> (背带间色裙), features alternating panels of red and
+                    turquoise. A lightweight silk shawl, or <em>Pibo</em> (披帛), flows over the
+                    arms, while a neatly arranged back-tied bun completes the appearance.
+                  </p>
+                </div>
+              </div>
+
+              <!-- 03 Early Tang - Emperor Gaozong -->
+              <div class="garment-row">
+                <div class="garment-image">
+                  <img
+                    src="images/tang-gaozong.jpg"
+                    alt="Tang dynasty fashion reconstruction
+           featuring a double-ring bun, patterned
+           upper garment and black-and-white striped skirt"
+                  />
+                </div>
+
+                <div class="garment-info">
+                  <h2>
+                    <span lang="zh">高宗时期</span>
+                    Early Tang – Emperor Gaozong
+                  </h2>
+
+                  <p class="garment-period">663 CE</p>
+
+                  <p>
+                    During the reign of Emperor Gaozong, elaborate hairstyles and decorative
+                    textiles added visual richness to women's fashion. This ensemble combines a
+                    narrow-sleeved inner blouse with a short-sleeved outer garment featuring a
+                    heart-shaped neckline.
+                  </p>
+
+                  <p>
+                    The striking black-and-white skirt consists of sixty-six alternating panels. A
+                    decorative torso band features paired animal motifs framed by pearl-like
+                    patterns. The elaborate double-ring hairstyle,
+                    <em>Shuanghuan Wangxian Ji</em> (双环望仙髻), is adorned with intricate gold
+                    ornaments.
+                  </p>
+                </div>
+              </div>
+
+              <!-- 04 Wu Zhou Dynasty -->
+              <div class="garment-row">
+                <div class="garment-image">
+                  <img
+                    src="images/tang-wuzhou.jpg"
+                    alt="Wu Zhou fashion reconstruction
+           featuring a floral Banbi, red pleated skirt,
+           elaborate hairpiece and forehead decoration"
+                  />
+                </div>
+
+                <div class="garment-info">
+                  <h2>
+                    <span lang="zh">武周时期</span>
+                    Wu Zhou Dynasty
+                  </h2>
+
+                  <p class="garment-period">690 – 705 CE</p>
+
+                  <p>
+                    During the reign of Wu Zetian, women's fashion included richly patterned
+                    textiles, decorative accessories, and elaborate hairstyles. This reconstruction
+                    features a floral front-opening <em>Banbi</em> (半臂) layered over a
+                    long-sleeved blouse and paired with a flowing red pleated skirt.
+                  </p>
+
+                  <p>
+                    A decorative belt with hanging ornaments and a silver scented sachet accentuate
+                    the waist. The sculptural hairpiece, golden side hairpin, and floral forehead
+                    decoration known as <em>Huadian</em> (花钿) create a distinctive and luxurious
+                    appearance.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Chapter Navigation -->
+              <nav class="chapter-nav" aria-label="Chapter navigation">
+                <a href="#qin-han">← Previous · Qin &amp; Han</a>
+                <a href="#song">Next · Song →</a>
+              </nav>
+            </section>
+
+            <section class="chapter" id="song" hidden>
+              <!-- Dynasty Title -->
+              <h1 tabindex="-1"><span lang="zh">宋代</span> · Song Dynasty</h1>
+
+              <p class="dynasty-period">960 – 1279 CE</p>
+
+              <!-- Introduction -->
+              <div class="dynasty-intro">
+                <h2>Key Clothing Styles</h2>
+
+                <p>
+                  Fashion during the Song dynasty embraced a more understated and refined aesthetic.
+                  Compared with the elaborate styles of the Tang dynasty, women's clothing often
+                  featured softer colors, slender silhouettes, and delicate decorative details.
+                </p>
+
+                <p>
+                  The growing influence of Neo-Confucian ideals contributed to an appreciation of
+                  modesty and restraint. Everyday clothing also reflected a balance between
+                  elegance, comfort, and practicality.
+                </p>
+              </div>
+
+              <!-- 01 Beizi -->
+              <div class="garment-row">
+                <div class="garment-image">
+                  <div class="artwork">
+                    <img
+                      src="images/song-beizi.jpg"
+                      alt="A woman wearing a long Song dynasty
+             Beizi with a straight collar and open front"
+                    />
+                  </div>
+                </div>
+
+                <div class="garment-info">
+                  <h2>
+                    <span lang="zh">褙子</span>
+                    Beizi
+                  </h2>
+
+                  <p>
+                    The <em>Beizi</em> was one of the most distinctive outer garments of the Song
+                    dynasty. It featured a straight collar, an open front, and a long, narrow
+                    silhouette.
+                  </p>
+
+                  <p>
+                    Often extending below the knees or reaching the ankles, the Beizi was layered
+                    over an inner garment and a long skirt. Its clean vertical lines and subtle
+                    decorative borders created an elegant and elongated appearance.
+                  </p>
+                </div>
+              </div>
+
+              <!-- 02 Shanqun and Moxiong -->
+              <div class="garment-row">
+                <div class="garment-image">
+                  <img
+                    src="images/song-shanqun.jpg"
+                    alt="Song dynasty women's clothing featuring
+           a lightweight blouse and a long skirt"
+                  />
+                </div>
+
+                <div class="garment-info">
+                  <h2>
+                    <span lang="zh">衫裙与抹胸</span>
+                    Shanqun and Moxiong
+                  </h2>
+
+                  <p>
+                    The combination of an upper garment and a separate skirt remained a popular
+                    choice for everyday wear. Lightweight blouses, known as <em>Shan</em> (衫), were
+                    paired with long skirts that allowed ease of movement.
+                  </p>
+
+                  <p>
+                    The <em>Moxiong</em> (抹胸), a fitted undergarment worn around the chest,
+                    provided an additional layer beneath the blouse or Beizi. Padded jackets were
+                    also worn during colder seasons.
+                  </p>
+                </div>
+              </div>
+
+              <!-- 03 Song Dynasty Ladies -->
+              <div class="garment-row">
+                <div class="garment-image">
+                  <img
+                    src="images/song-ladies.jpg"
+                    alt="Song dynasty ladies wearing elegant
+         layered garments with traditional hairstyles"
+                  />
+                </div>
+
+                <div class="garment-info">
+                  <h2>
+                    <span lang="zh">宋代仕女</span>
+                    Ladies of the Song Dynasty
+                  </h2>
+
+                  <p>
+                    Depictions of women in Song dynasty paintings often reveal an appreciation of
+                    natural beauty, graceful posture, and understated elegance. Soft colors, flowing
+                    fabrics, and delicate patterns contribute to a refined appearance.
+                  </p>
+
+                  <p>
+                    Hairstyles were often arranged in elegant buns adorned with hairpins, combs, or
+                    fresh flowers. Light makeup, delicately shaped eyebrows, and softly tinted lips
+                    complemented the overall aesthetic.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Chapter Navigation -->
+              <nav class="chapter-nav" aria-label="Chapter navigation">
+                <a href="#sui-tang">← Previous · Sui &amp; Tang</a>
+                <a href="#ming">Next · Ming →</a>
+              </nav>
+            </section>
+
+            <section class="chapter" id="ming" hidden>
+              <!-- Dynasty Title -->
+              <h1 tabindex="-1"><span lang="zh">明代</span> · Ming Dynasty</h1>
+
+              <p class="dynasty-period">1368 – 1644 CE</p>
+
+              <!-- Introduction -->
+              <div class="dynasty-intro">
+                <h2>Key Clothing Styles</h2>
+
+                <p>
+                  Fashion during the Ming dynasty reflected a strong emphasis on social hierarchy,
+                  ceremonial traditions, and cultural identity. Drawing inspiration from the Han,
+                  Tang, and Song dynasties, Ming clothing continued to evolve through changing
+                  aesthetic preferences and textile craftsmanship.
+                </p>
+
+                <p>
+                  Women's clothing featured a variety of collar styles, including crossed collars,
+                  round necklines, square necklines, and standing collars. The middle and late Ming
+                  periods witnessed a growing diversity of fashionable silhouettes, fabrics, and
+                  decorative details.
+                </p>
+              </div>
+
+              <!-- 01 Aoqun and Mamianqun -->
+              <div class="garment-row">
+                <div class="garment-image">
+                  <img
+                    src="images/ming-mamianqun.jpg"
+                    alt="Ming dynasty women's clothing featuring
+           a traditional jacket and a pleated Mamianqun"
+                  />
+                </div>
+
+                <div class="garment-info">
+                  <h2>
+                    <span lang="zh">袄裙与马面裙</span>
+                    Aoqun and Mamianqun
+                  </h2>
+
+                  <p>
+                    The <em>Aoqun</em> was one of the most recognizable ensembles of the Ming
+                    dynasty. Women commonly paired a long skirt with an unlined blouse, known as
+                    <em>Shan</em> (衫), or a lined jacket called <em>Ao</em> (袄).
+                  </p>
+
+                  <p>
+                    The <em>Mamianqun</em> (马面裙), also known as the horse-face skirt, featured
+                    flat overlapping panels at the front and back, with pleats arranged along both
+                    sides. This distinctive construction allowed freedom of movement while
+                    maintaining an elegant silhouette.
+                  </p>
+                </div>
+              </div>
+
+              <!-- 02 Bijia and Pifeng -->
+              <div class="garment-row">
+                <div class="garment-image">
+                  <img
+                    src="images/ming-bijia.jpg"
+                    alt="A Ming dynasty woman wearing a sleeveless
+           Bijia over layered traditional garments"
+                  />
+                </div>
+
+                <div class="garment-info">
+                  <h2>
+                    <span lang="zh">比甲与披风</span>
+                    Bijia and Pifeng
+                  </h2>
+
+                  <p>
+                    Layering was an important element of Ming dynasty fashion. The
+                    <em>Bijia</em> was a sleeveless, front-opening outer garment worn over a blouse
+                    or jacket, while the <em>Pifeng</em> featured a loose silhouette and wide
+                    sleeves.
+                  </p>
+
+                  <p>
+                    Long outer garments such as the
+                    <em>Beizi</em> (褙子) also remained in use. For formal occasions, women of
+                    recognized rank wore ceremonial accessories such as the embroidered
+                    <em>Xiapei</em> (霞帔), which reflected their social status.
+                  </p>
+                </div>
+              </div>
+
+              <!-- 03 Standing Collars and Metal Buttons -->
+              <div class="garment-row">
+                <div class="garment-image">
+                  <img
+                    src="images/ming-liling.jpg"
+                    alt="Late Ming dynasty women's clothing
+           featuring a standing collar and decorative
+           metal buttons"
+                  />
+                </div>
+
+                <div class="garment-info">
+                  <h2>
+                    <span lang="zh">立领与金属钮扣</span>
+                    Standing Collars and Metal Buttons
+                  </h2>
+
+                  <p>
+                    During the middle and late Ming dynasty, standing collars, known as
+                    <em>Liling</em>
+                    (立领), became increasingly fashionable in women's clothing. The upright collar
+                    created a structured neckline and introduced a distinctive silhouette.
+                  </p>
+
+                  <p>
+                    Decorative metal buttons served both functional and ornamental purposes. Crafted
+                    in various shapes and intricate designs, these small accessories reflected the
+                    growing sophistication of Ming dynasty craftsmanship and fashion.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Chapter Navigation -->
+              <nav class="chapter-nav" aria-label="Chapter navigation">
+                <a href="#song">← Previous · Song</a>
+                <a href="#qing">Next · Qing →</a>
+              </nav>
+            </section>
+
+            <section class="chapter" id="qing" hidden>
+              <!-- Dynasty Title -->
+              <h1 tabindex="-1"><span lang="zh">清代</span> · Qing Dynasty</h1>
+
+              <p class="dynasty-period">1644 – 1912 CE</p>
+
+              <!-- Introduction -->
+              <div class="dynasty-intro">
+                <h2>Key Clothing Styles</h2>
+
+                <p>
+                  Fashion during the Qing dynasty reflected the cultural exchange between Manchu and
+                  Han Chinese traditions. Manchu clothing retained elements of its equestrian
+                  heritage, while traditional Chinese ceremonial customs, decorative motifs, and
+                  textile craftsmanship continued to influence the development of clothing.
+                </p>
+
+                <p>
+                  Women's fashion displayed considerable diversity in silhouettes, hairstyles, and
+                  accessories. Although Manchu and Han Chinese women maintained distinct clothing
+                  traditions, their styles gradually influenced one another throughout the dynasty.
+                </p>
+              </div>
+
+              <!-- 01 Manchu Robes and Vests -->
+              <div class="garment-row">
+                <div class="garment-image">
+                  <img
+                    src="images/qing-qizhuang.jpg"
+                    alt="A Manchu woman wearing a traditional
+           Qing dynasty robe with an embroidered vest
+           and elevated platform shoes"
+                  />
+                </div>
+
+                <div class="garment-info">
+                  <h2>
+                    <span lang="zh">满族旗装与马甲</span>
+                    Manchu Robes and Vests
+                  </h2>
+
+                  <p>
+                    Traditional Manchu women's clothing, known as <em>Qizhuang</em> (旗装), often
+                    featured long robes with a straight silhouette, asymmetrical fastenings, and
+                    decorative borders along the collar, cuffs, and hem.
+                  </p>
+
+                  <p>
+                    A sleeveless vest, or <em>Majia</em> (马甲), was frequently layered over the
+                    robe. Distinctive elevated shoes known as <em>Huapendi</em> (花盆底鞋), or
+                    flowerpot shoes, added height and created a characteristic silhouette.
+                  </p>
+                </div>
+              </div>
+
+              <!-- 02 Han Chinese Jackets and Skirts -->
+              <div class="garment-row">
+                <div class="garment-image">
+                  <img
+                    src="images/qing-aoqun.jpg"
+                    alt="A Han Chinese woman wearing a Qing
+           dynasty embroidered jacket and a traditional
+           horse-face skirt"
+                  />
+                </div>
+
+                <div class="garment-info">
+                  <h2>
+                    <span lang="zh">汉族袄裙与马面裙</span>
+                    Han Chinese Jackets and Skirts
+                  </h2>
+
+                  <p>
+                    Han Chinese women continued to wear traditional combinations of jackets and
+                    skirts, including the <em>Aoqun</em> (袄裙) and <em>Mamianqun</em> (马面裙).
+                    Elaborate embroidery, contrasting borders, and decorative trims became prominent
+                    features of these garments.
+                  </p>
+
+                  <p>
+                    Different front-opening styles included the overlapping <em>Dajin</em> (大襟),
+                    the curved <em>Pipajin</em> (琵琶襟), and the symmetrical
+                    <em>Duijin</em> (对襟). Loose outer garments such as the <em>Pifeng</em> (披风)
+                    were also worn to complete the ensemble.
+                  </p>
+                </div>
+              </div>
+
+              <!-- 03 Court Dress and Headdresses -->
+              <div class="garment-row">
+                <div class="garment-image">
+                  <img
+                    src="images/qing-court.jpg"
+                    alt="Qing dynasty court attire featuring
+           elaborate embroidery, ornamental hairpins,
+           and a traditional Manchu headdress"
+                  />
+                </div>
+
+                <div class="garment-info">
+                  <h2>
+                    <span lang="zh">宫廷服饰与头饰</span>
+                    Court Dress and Headdresses
+                  </h2>
+
+                  <p>
+                    Women's court attire reflected the strict hierarchy of the Qing imperial
+                    household. Garments such as the <em>Longgua</em> (龙褂), a ceremonial surcoat
+                    decorated with dragon motifs, expressed rank through their colors, patterns, and
+                    elaborate embroidery.
+                  </p>
+
+                  <p>
+                    Manchu hairstyles included the distinctive
+                    <em>Liangbatou</em> (两把头), with hair arranged horizontally on either side of
+                    the head. During the late Qing dynasty, the elaborate <em>Dalachi</em> (大拉翅)
+                    headdress became fashionable, often decorated with silk flowers, pearls, and
+                    ornamental hairpins.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Chapter Navigation -->
+              <nav class="chapter-nav" aria-label="Chapter navigation">
+                <a href="#ming">← Previous · Ming</a>
+                <a href="#modern">Next · Modern Era →</a>
+              </nav>
+            </section>
+
+            <!-- Modern Era -->
+            <section class="chapter" id="modern" hidden>
+              <!-- Dynasty Title -->
+              <h1 tabindex="-1"><span lang="zh">近代</span> · Modern Era</h1>
+
+              <p class="dynasty-period">1912 – 1949 CE</p>
+
+              <!-- Introduction -->
+              <div class="dynasty-intro">
+                <h2>Key Clothing Styles</h2>
+
+                <p>
+                  Women's fashion during the Republican era reflected the growing influence of
+                  Western culture and modern lifestyles. Traditional Chinese clothing gradually
+                  incorporated Western tailoring techniques, creating new silhouettes and styles.
+                </p>
+
+                <p>
+                  The modern Qipao emerged in the 1920s, drawing inspiration from Qing dynasty
+                  Manchu robes, traditional Han Chinese garments, and Western fashion.
+                </p>
+              </div>
+
+              <!-- 01 Aoqun with Flared Sleeves -->
+              <div class="garment-row">
+                <div class="garment-image">
+                  <img
+                    src="images/modern-aoqun.jpg"
+                    alt="A Republican-era female student
+           wearing a short jacket with flared
+           sleeves and a long skirt"
+                  />
+                </div>
+
+                <div class="garment-info">
+                  <h2>
+                    <span lang="zh">倒大袖袄裙</span>
+                    Aoqun with Flared Sleeves
+                  </h2>
+
+                  <p>
+                    The <em>Aoqun</em> retained the traditional two-piece structure of a short
+                    jacket and a long skirt, featuring gently flared sleeves and a widened jacket
+                    hem.
+                  </p>
+
+                  <p>
+                    Popularized by female students during the 1910s and 1920s, this style was known
+                    as <em>Wenming Xinzhuang</em> (文明新装), reflecting changing attitudes toward
+                    women's education and independence.
+                  </p>
+                </div>
+              </div>
+
+              <!-- 02 Qipao -->
+              <div class="garment-row">
+                <div class="garment-image">
+                  <img
+                    src="images/modern-qipao.jpg"
+                    alt="A woman wearing a fitted 1930s
+           Qipao with a standing collar and
+           decorative knot buttons"
+                  />
+                </div>
+
+                <div class="garment-info">
+                  <h2>
+                    <span lang="zh">旗袍</span>
+                    Qipao
+                  </h2>
+
+                  <p>
+                    The <em>Qipao</em> gradually evolved from a loose, straight-cut robe in the
+                    1920s into a more fitted silhouette that emphasized the natural curves of the
+                    body.
+                  </p>
+
+                  <p>
+                    By the 1930s, standing collars, diagonal closures, decorative knot buttons known
+                    as <em>Pankou</em> (盘扣), and high side slits became distinctive features.
+                    Sleeve lengths and hemlines varied with changing fashion trends.
+                  </p>
+                </div>
+              </div>
+
+              <!-- 03 Western-Style Fashion -->
+              <div class="garment-row">
+                <div class="garment-image">
+                  <img
+                    src="images/modern-western.jpg"
+                    alt="A fashionable Republican-era
+           woman wearing a Western-style dress
+           with a hat and gloves"
+                  />
+                </div>
+
+                <div class="garment-info">
+                  <h2>
+                    <span lang="zh">西式装扮</span>
+                    Western-Style Fashion
+                  </h2>
+
+                  <p>
+                    Western-style dresses, tailored suits, and overcoats became increasingly popular
+                    among urban women, often accompanied by hats, gloves, handbags, and high heels.
+                  </p>
+
+                  <p>
+                    The combination of traditional Chinese flat-cut construction and Western draping
+                    techniques introduced new possibilities in garment design and tailoring.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Chapter Navigation -->
+              <nav class="chapter-nav" aria-label="Chapter navigation">
+                <a href="#qing">← Previous · Qing</a>
+              </nav>
+            </section>
+          </div>
+        </main>
+      </div>
+
+      <div class="rod">
+        <i></i>
+        <i></i>
+      </div>
+    </div>
+
+    <!-- Shared footer and copyright credits. -->
+    <footer class="site-footer">
+      &copy; 2026 Chinese Fashion Culture &middot;
+      <a href="copyright.html">Copyright &amp; Credits</a>
+    </footer>
+  </body>
+</html>
