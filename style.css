@@ -4592,7 +4592,7 @@ html[data-cfc-input="keyboard"] :is(.gf-close, .hm-close, .tx-dialog-close, .acc
   height: auto;
   max-height: calc(100vh - 24px);
   max-height: calc(100dvh - 24px);
-  overflow: auto;
+  overflow: hidden;
   overscroll-behavior: contain;
 }
 .hairstyles-makeup #hm-dialog .hm-dialog-inner {
@@ -4628,8 +4628,8 @@ html[data-cfc-input="keyboard"] :is(.gf-close, .hm-close, .tx-dialog-close, .acc
   width: auto;
   height: auto;
   max-width: min(680px, calc(100vw - 54px));
-  max-height: min(780px, calc(100vh - 146px));
-  max-height: min(780px, calc(100dvh - 146px));
+  max-height: min(780px, calc(100vh - 180px));
+  max-height: min(780px, calc(100dvh - 180px));
   margin: 0 auto;
   object-fit: contain;
 }
