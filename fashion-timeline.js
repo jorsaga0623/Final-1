@@ -37,16 +37,26 @@ function initFashionTimeline() {
       }
     }
     const heading = activeChapter.querySelector("h1");
+    const nav = document.querySelector(".chapter-index");
+    const selectedLink = nav?.querySelector('[aria-current="page"]');
+    revealDynastyItem(nav, selectedLink);
     if (focusHeading) {
-      heading.focus({ preventScroll: true });
-      document.querySelector("main").scrollIntoView();
+      // Pointer navigation needs scrolling, not an automatic focus ring on the heading.
+      if (document.documentElement.dataset.cfcInput === "keyboard") {
+        heading.focus({ preventScroll: true });
+      }
+      document.querySelector("main").scrollIntoView({ block: "start" });
     }
     updateParallax();
   }
 
   // Recalculate the active illustration position on scroll and resize.
   window.addEventListener("scroll", updateParallax, { passive: true });
-  window.addEventListener("resize", updateParallax);
+  window.addEventListener("resize", () => {
+    updateParallax();
+    const nav = document.querySelector(".chapter-index");
+    revealDynastyItem(nav, nav?.querySelector('[aria-current="page"]'));
+  });
   window.addEventListener("hashchange", () =>
     showChapter(chapters.some((c) => "#" + c.id === location.hash)),
   );

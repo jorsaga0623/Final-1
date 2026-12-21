@@ -1,5 +1,28 @@
 "use strict";
 
+/* Input modality: preserve keyboard focus, avoid decorative rings on touch. */
+document.addEventListener("pointerdown", () => {
+  document.documentElement.dataset.cfcInput = "pointer";
+}, true);
+document.addEventListener("keydown", (event) => {
+  if (!["Shift", "Control", "Alt", "Meta"].includes(event.key)) {
+    document.documentElement.dataset.cfcInput = "keyboard";
+  }
+}, true);
+
+// Move a selected item into view horizontally without scrolling the page.
+function revealDynastyItem(nav, item) {
+  if (!nav || !item || !isHorizontalDynastyNav(nav) || nav.scrollWidth <= nav.clientWidth + 1) return;
+  const n = nav.getBoundingClientRect();
+  const r = item.getBoundingClientRect();
+  if (r.left < n.left + 5) nav.scrollLeft += r.left - n.left - 5;
+  else if (r.right > n.right - 5) nav.scrollLeft += r.right - n.right + 5;
+}
+function isHorizontalDynastyNav(nav) {
+  return getComputedStyle(nav).flexDirection === "row";
+}
+
+
 /* Shared navigation — desktop mega menu and mobile disclosure. */
 const menuToggle = document.querySelector(".menu-toggle");
 const mainNavigation = document.getElementById("main-navigation");
@@ -477,6 +500,11 @@ document.addEventListener("DOMContentLoaded", () => {
   const image = page.querySelector("#hm-dialog-image");
   const close = page.querySelector(".hm-close");
   let opener = null;
+  let referenceButtons = [];
+  let referenceIndex = 0;
+  const prev = dialog.querySelector(".hm-prev");
+  const next = dialog.querySelector(".hm-next");
+  const counter = dialog.querySelector(".hm-position");
 
   function updateImage(img) {
     img.closest(".hm-media")?.classList.toggle("hm-loaded", img.complete && img.naturalWidth > 0);
@@ -497,7 +525,10 @@ document.addEventListener("DOMContentLoaded", () => {
       if (i === index) link.setAttribute("aria-current", "location");
       else link.removeAttribute("aria-current");
     });
+    revealDynastyItem(nav, eraLinks[index]);
     if (scroll) {
+      eraPanels[index].style.scrollMarginTop = isHorizontalDynastyNav(nav)
+        ? (nav.offsetHeight + 16) + "px" : "30px";
       eraPanels[index].scrollIntoView({
         block: "start",
         behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches
@@ -516,21 +547,46 @@ document.addEventListener("DOMContentLoaded", () => {
     button.addEventListener("click", () => selectEra(Number(button.dataset.hmEra)));
   });
   selectEra(0, false);
+  window.addEventListener("resize", () => {
+    revealDynastyItem(nav, eraLinks.find(link => link.hasAttribute("aria-current")));
+  });
 
-  // Open the original image, not the cropped thumbnail.
+  // Browse the visible reference images in the current dynasty, in page order.
+  function showReference(index) {
+    if (!referenceButtons[index]) return;
+    referenceIndex = index;
+    const thumbnail = referenceButtons[index].querySelector("img");
+    image.alt = thumbnail.alt;
+    image.closest(".hm-media").classList.remove("hm-loaded");
+    image.src = thumbnail.currentSrc || thumbnail.getAttribute("src");
+    updateImage(image);
+    prev.disabled = index === 0;
+    next.disabled = index === referenceButtons.length - 1;
+    counter.textContent = (index + 1) + " / " + referenceButtons.length;
+    if (document.activeElement?.disabled) close.focus({ preventScroll: true });
+  }
   page.querySelectorAll(".hm-reference-grid .hm-card-button").forEach((button) => {
     button.addEventListener("click", () => {
-      const thumbnail = button.querySelector("img");
-      if (!thumbnail) return;
+      const grid = button.closest(".hm-reference-grid");
+      referenceButtons = [...grid.querySelectorAll(".hm-card-button")].filter(item =>
+        item.getClientRects().length > 0 && item.querySelector("img")?.getAttribute("src")
+      );
+      const index = referenceButtons.indexOf(button);
+      if (index < 0) return;
       opener = button;
-      image.alt = thumbnail.alt;
-      image.closest(".hm-media").classList.remove("hm-loaded");
-      image.src = thumbnail.currentSrc || thumbnail.getAttribute("src");
-      updateImage(image);
+      showReference(index);
       if (!dialog.open) dialog.showModal();
       document.documentElement.classList.add("hm-modal-open");
-      close.focus();
+      close.focus({ preventScroll: true });
     });
+  });
+  prev.addEventListener("click", () => showReference(referenceIndex - 1));
+  next.addEventListener("click", () => showReference(referenceIndex + 1));
+  dialog.addEventListener("keydown", event => {
+    if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
+      event.preventDefault();
+      showReference(referenceIndex + (event.key === "ArrowLeft" ? -1 : 1));
+    }
   });
 
   close.addEventListener("click", () => dialog.close());
@@ -616,11 +672,17 @@ document.addEventListener("DOMContentLoaded", () => {
         if (!panel.hidden) loadImages(panel);
       });
 
-      if (moveFocus) tab.focus();
+      if (moveFocus) tab.focus({ preventScroll: true });
+      revealDynastyItem(tablist, tab);
     }
 
     tabs.forEach((tab, index) => {
-      tab.addEventListener("click", () => selectDynasty(tab));
+      tab.addEventListener("click", () => {
+        selectDynasty(tab);
+        if (isHorizontalDynastyNav(tablist)) {
+          tablist.parentElement.scrollIntoView({ block: "start", behavior: "instant" });
+        }
+      });
       tab.addEventListener("keydown", (event) => {
         let next = index;
         switch (event.key) {
@@ -646,12 +708,12 @@ document.addEventListener("DOMContentLoaded", () => {
       });
     });
 
-    const mobile = window.matchMedia("(max-width: 760px)");
     function updateOrientation() {
-      tablist.setAttribute("aria-orientation", mobile.matches ? "horizontal" : "vertical");
+      tablist.setAttribute("aria-orientation", isHorizontalDynastyNav(tablist) ? "horizontal" : "vertical");
+      revealDynastyItem(tablist, tabs.find(tab => tab.getAttribute("aria-selected") === "true"));
     }
     updateOrientation();
-    mobile.addEventListener("change", updateOrientation);
+    window.addEventListener("resize", updateOrientation);
 
     if (tabs.length) {
       selectDynasty(tabs.find((tab) => tab.getAttribute("aria-selected") === "true") || tabs[0]);

@@ -1023,7 +1023,7 @@
         <!-- hm-scroll-content -->
       </div>
       <!-- hm-scroll-layout -->
-      <!-- Image-only viewer: no description, categories, thumbnails or page controls. -->
+      <!-- Reference image viewer: image, close button and previous/next controls. -->
       <dialog class="hm-dialog" id="hm-dialog" aria-label="Reference image viewer">
         <div class="hm-dialog-inner">
           <div class="hm-dialog-top">
@@ -1036,6 +1036,11 @@
                 <img id="hm-dialog-image" alt="" />
               </div>
             </div>
+          </div>
+          <div class="hm-dialog-navigation" aria-label="Reference image navigation">
+            <button type="button" class="hm-step hm-prev">← Previous</button>
+            <span class="hm-position" aria-live="polite">1 / 1</span>
+            <button type="button" class="hm-step hm-next">Next →</button>
           </div>
         </div>
       </dialog>
