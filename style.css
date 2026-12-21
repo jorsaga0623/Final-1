@@ -1295,7 +1295,14 @@ a {
 
   .resources-links {
     border-top: 1px solid #bfb7a8;
+    border-left: 0;
     padding: 12px 0;
+  }
+
+  /* Prevent the Fabrics fallback desktop divider from carrying into one column. */
+  .site-header .resources-panel-inner > .resources-links {
+    border-left: 0;
+    padding-left: 0;
   }
 
   .resources-intro p {
@@ -4735,13 +4742,13 @@ html[data-cfc-input="keyboard"] :is(.gf-close, .hm-close, .tx-dialog-close, .acc
   padding: 5px;
   margin: 0 0 22px;
   border: 0;
-  border-bottom: 1px solid #ad997a;
-  background: var(--dynasty-nav-bg) !important;
-  box-shadow: 0 3px 9px #42382d25;
+  border-bottom: 1px solid #b9a992;
+  background: #f5f2ea !important;
+  box-shadow: 0 3px 9px #25434a18;
   overflow-x: auto;
   overflow-y: hidden;
   scrollbar-width: thin;
-  scrollbar-color: #978063 #d8ccb6;
+  scrollbar-color: #50736f #f5f2ea;
   -webkit-overflow-scrolling: touch;
 }
 .roll #fashion-timeline .chapter-index a {
@@ -4759,15 +4766,16 @@ html[data-cfc-input="keyboard"] :is(.gf-close, .hm-close, .tx-dialog-close, .acc
   border: 0;
   border-radius: 2px;
   background: transparent;
-  color: var(--dynasty-nav-ink);
+  color: #514639;
   text-decoration: none;
   white-space: nowrap;
   font: 400 16px/1.25 "PT Serif", Georgia, serif;
 }
 .roll #fashion-timeline .chapter-index a[aria-current="page"] {
   border: 0;
-  background: var(--dynasty-nav-active);
-  color: white;
+  background: #dee6e3;
+  color: #25434a;
+  box-shadow: inset 3px 0 0 #50736f;
   font-weight: 700;
 }
 .roll #fashion-timeline .chapter-index small {
@@ -4782,7 +4790,7 @@ html[data-cfc-input="keyboard"] :is(.gf-close, .hm-close, .tx-dialog-close, .acc
   text-decoration: none;
 }
 .roll #fashion-timeline > .chapter-index::-webkit-scrollbar { height: 5px; }
-.roll #fashion-timeline > .chapter-index::-webkit-scrollbar-thumb { background: #978063; border-radius: 9px; }
+.roll #fashion-timeline > .chapter-index::-webkit-scrollbar-thumb { background: #50736f; border-radius: 9px; }
 .hairstyles-makeup .hm-scroll-layout { display: block; min-width: 0; }
 .hairstyles-makeup .hm-scroll-layout > .hm-scroll-nav {
   position: sticky;
